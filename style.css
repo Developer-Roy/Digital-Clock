@@ -1,0 +1,48 @@
+@import url('https://fonts.googleapis.com/css2?family=Geist:wght@100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Geist", sans-serif;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: auto;
+    background: #000;
+    color: #fff;
+}
+
+.clock{
+    text-align: center;
+}
+
+.timeClock{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+
+.timeClock #ampm{
+    text-transform: uppercase;
+    color: #616161;
+    font-weight: 600;
+}
+
+.time{
+    font-size: 5rem;
+    font-weight: 600;
+    display: inline-block;
+}
+
+
+.date{
+    margin-top: 8px;
+    font-weight: 600;
+    color: #616161;
+}
